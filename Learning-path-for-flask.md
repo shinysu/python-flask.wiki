@@ -1,5 +1,3 @@
-Welcome to the python-flask wiki!
-
 Learning path
 
 1.First application - Hello world using flask
