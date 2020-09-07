@@ -1,4 +1,3 @@
-Learning path
 
 1.First application - Hello world using flask
 
